@@ -24,10 +24,10 @@ Here are some ideas to get you started:
 
 ###  About Me
 - Working on **Full Stack & Real Projects**
-- Learning **DSA, System Design**
+- Learning **DSA, System Design, Go**
 - Interested in **Scalable Systems & Backend**
 - Ask me about **C++, JS, React, Node**
-- Fun fact: *I fix bugs by creating new ones *
+- Fun fact: **I fix bugs by creating new ones**
 
 ---
 
