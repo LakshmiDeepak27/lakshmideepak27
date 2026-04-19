@@ -68,7 +68,8 @@ Here are some ideas to get you started:
 using namespace std;
 
 int main() {
-    int i=0;
-    for(int i;i<9;i++)
+    int i=1;
+    for(int i;i<=7;i++)
       cout<<"Code";
+    return 0;
 } 
